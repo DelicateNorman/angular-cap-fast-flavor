@@ -1,0 +1,2 @@
+mean 0.0 growing modes 632 max error 6.2e-12 least slack 0.03235
+mean 0.5 growing modes 602 max error 1.81e-12 least slack 0.02429

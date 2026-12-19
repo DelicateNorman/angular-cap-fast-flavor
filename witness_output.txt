@@ -1,0 +1,10 @@
+asymptotic trial coefficient [1.18718574368302551 +/- 2.11e-19]
+M=4^6; scaled loss between [1.20593574368303 +/- 4.50e-15] [1.21062324368303 +/- 4.50e-15]
+M=4^8; scaled loss between [1.19187324368303 +/- 4.50e-15] [1.19304511868303 +/- 4.50e-15]
+M=4^10; scaled loss between [1.18835761868303 +/- 4.50e-15] [1.18865058743303 +/- 4.50e-15]
+M=4^12; scaled loss between [1.18747871243303 +/- 4.50e-15] [1.18755195462053 +/- 4.50e-15]
+M=4^16; scaled loss between [1.18720405422990 +/- 5.10e-16] [1.18720863186662 +/- 7.41e-16]
+M=4^20; scaled loss between [1.18718688809221 +/- 4.81e-15] [1.18718717419450 +/- 1.20e-16]
+rejected infeasible patches patch separation
+rejected wrong side determinant signs
+rejected reversed endpoints determinant signs

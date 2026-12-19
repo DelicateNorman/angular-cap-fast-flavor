@@ -1,0 +1,3 @@
+both directional Cauchy forms verified for real components
+complex square and remainder verified
+core determinant slopes verified; trial coefficient -169/135 + 1825*sqrt(3)/1296 1.18718574368303
